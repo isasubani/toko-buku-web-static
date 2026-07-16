@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply min-h-screen;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3 font-semibold transition-all duration-200;
+  }
+
+  .btn-wa {
+    @apply btn-primary text-white shadow-lg hover:shadow-xl active:scale-95;
+    background-color: #25D366;
+  }
+  .btn-wa:hover {
+    background-color: #1da851;
+  }
+
+  .btn-accent {
+    @apply btn-primary text-white shadow-md hover:shadow-lg active:scale-95;
+    background-color: #D4943A;
+  }
+  .btn-accent:hover {
+    background-color: #b37a2f;
+  }
+
+  .card-book {
+    @apply rounded-xl bg-white shadow-md transition-all duration-300 hover:shadow-xl hover:-translate-y-1 overflow-hidden;
+  }
+
+  .badge-new {
+    @apply absolute top-3 left-3 rounded-full bg-emerald-500 px-3 py-1 text-xs font-bold text-white shadow;
+  }
+
+  .badge-limited {
+    @apply absolute top-3 right-3 rounded-full bg-red-500 px-3 py-1 text-xs font-bold text-white shadow;
+  }
+
+  .section-heading {
+    @apply font-display text-2xl font-bold text-navy-800 md:text-3xl;
+  }
+}
